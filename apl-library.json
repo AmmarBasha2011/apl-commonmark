@@ -1,0 +1,20 @@
+{
+  "name": "commonmark",
+  "package": "commonmark",
+  "version": "1.0.0",
+  "title": "مكتبة commonmark — ماركداون CommonMark للغة APL",
+  "description": "ماركداون CommonMark. كلمات عربية للغة APL تلف حزمة commonmark.",
+  "entry": "commonmark_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "commonmark"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "commonmark"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-commonmark"
+}
