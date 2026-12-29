@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة commonmark للغة APL
 
 ماركداون CommonMark. كلمات عربية للغة APL تلف حزمة Python الحقيقية `commonmark`.
